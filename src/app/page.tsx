@@ -103,7 +103,7 @@ export default function Home() {
       <div className="frame">
         <header className="titleBar">
           <div className="badge">PIXEL MODE</div>
-          <div className="title">COUNTDOWN</div>
+          <div className="title">COUNTDOWN ZUBAIR</div>
         </header>
 
         <section className="panel" aria-live="polite">
